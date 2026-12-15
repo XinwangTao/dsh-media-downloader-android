@@ -42,7 +42,15 @@ import okhttp3.Request
  * so the caller re-resolves (CONTRACT.md §4.3). Downloading never re-resolves,
  * resolving never downloads — the stages stay separated.
  */
-class DownloadEngine(private val context: Context) {
+class DownloadEngine(
+    private val context: Context,
+    /**
+     * Injectable so the retry rule can be asserted without a device: the shape of
+     * "a transport failure is asked again" is what must be pinned, and that cannot
+     * be observed by reading the flag next to [buildDownloadClient].
+     */
+    private val clientOverride: OkHttpClient? = null,
+) {
 
     /**
      * P2 access for the merge path. Lazily created because constructing it is
@@ -92,7 +100,16 @@ class DownloadEngine(private val context: Context) {
     class HttpStatusException(val status: Int) : Exception("HTTP $status from gateway")
     class VerifyException(message: String) : Exception(message)
 
-    private val client: OkHttpClient = buildDownloadClient()
+    /**
+     * A redirect chain that is broken or too long.
+     *
+     * An [IOException] so it still reads as a transport problem to callers, but
+     * explicitly **not** retryable: asking again gets the same Location header and
+     * the same dead end, only later.
+     */
+    class BrokenRedirectException(message: String) : IOException(message)
+
+    private val client: OkHttpClient = clientOverride ?: buildDownloadClient()
 
     suspend fun download(
         asset: Asset,
@@ -443,7 +460,34 @@ class DownloadEngine(private val context: Context) {
     // ---- helpers -----------------------------------------------------------
 
     /** Manual redirect accounting: a redirect loop must terminate, so the cap is explicit. */
-    private fun openWithRedirects(asset: Asset, offset: Long): Pair<okhttp3.Response, Int> {
+    /**
+     * Opens the asset, following at most [MAX_REDIRECTS] hops, retrying a
+     * transport failure with a **fresh call**.
+     *
+     * The retry is here, not in OkHttp, because `retryOnConnectionFailure` covers
+     * only *connection* failures — a pooled socket the peer already closed, a route
+     * that cannot be reached. It does not cover the shape this app actually hit:
+     * the peer accepts the connection and never sends a byte, which ends in
+     * `SocketTimeoutException` after readTimeout. No client flag changes that;
+     * only asking again does. See [withTransportRetry] and
+     * `DownloadClientBehaviourTest`.
+     *
+     * Retrying is safe because nothing has been written yet: the `.part` file is
+     * untouched until [download] starts streaming, and `Range` makes the next
+     * attempt resume rather than restart.
+     */
+    private fun openWithRedirects(asset: Asset, offset: Long): Pair<okhttp3.Response, Int> =
+        withTransportRetry(
+            attempts = OPEN_ATTEMPTS,
+            gapMs = OPEN_RETRY_GAP_MS,
+            sleep = { Thread.sleep(it) },
+            // A broken redirect chain returns the same Location next time; retrying
+            // it only delays the report. Everything else that surfaces as an
+            // IOException here is transport-level and worth one more call.
+            isRetryable = { e -> e !is BrokenRedirectException },
+        ) { openOnce(asset, offset) }
+
+    private fun openOnce(asset: Asset, offset: Long): Pair<okhttp3.Response, Int> {
         var url = asset.url
         var hops = 0
         while (true) {
@@ -457,7 +501,9 @@ class DownloadEngine(private val context: Context) {
                 response.close()
                 hops++
                 if (hops > MAX_REDIRECTS || next == null) {
-                    throw IOException("redirect chain broken or longer than $MAX_REDIRECTS hops (at $url)")
+                    throw BrokenRedirectException(
+                        "redirect chain broken or longer than $MAX_REDIRECTS hops (at $url)",
+                    )
                 }
                 url = next.toString()
                 continue
@@ -524,9 +570,19 @@ class DownloadEngine(private val context: Context) {
         else -> "application/octet-stream"
     }
 
-    private companion object {
+    internal companion object {
         const val MAX_REDIRECTS = 5
         val REDIRECT_CODES = setOf(301, 302, 303, 307, 308)
+
+        /**
+         * How many times a transport failure may be retried before the download is
+         * reported as failed. Two attempts total: enough for the stale-socket case
+         * (one fresh connection), not an open-ended loop.
+         */
+        const val OPEN_ATTEMPTS = 2
+
+        /** 1100 ms, the same floor §7 puts on request spacing — see MIN_REQUEST_GAP_MS. */
+        const val OPEN_RETRY_GAP_MS = 1_100L
     }
 }
 
