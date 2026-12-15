@@ -158,14 +158,21 @@ class LifecycleWiringTest {
     }
 
     private fun findRepoRoot(): File {
+        // The marker is the contract itself, not an "android-app" subdirectory:
+        // requiring the latter encoded the workspace layout (module one level down)
+        // and made every test in this file fail in a standalone clone, where the
+        // module IS the root and no such subdirectory exists.
         var dir: File? = File(System.getProperty("user.dir")).absoluteFile
         while (dir != null) {
-            if (File(dir, "contracts/CONTRACT.md").exists() && File(dir, "android-app").isDirectory) {
+            if (File(dir, "contracts/CONTRACT.md").exists() && File(dir, "fixtures/input").isDirectory) {
                 return dir
             }
             dir = dir.parentFile
         }
-        throw AssertionError("cannot locate repo root from ${System.getProperty("user.dir")}")
+        throw AssertionError(
+            "cannot locate repo root (needs contracts/CONTRACT.md + fixtures/input); " +
+                "user.dir=${System.getProperty("user.dir")}",
+        )
     }
     /**
      * Finds the body of [declaration] inside [text], skipping string literals,
