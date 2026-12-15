@@ -95,14 +95,34 @@
 这三个文件**不在仓库里**，需要从 [Releases](https://github.com/XinwangTao/dsh-media-downloader-android/releases/latest) 下载后放进 `app/libs/`：
 
 ```
-app/libs/common-0.14.0.aar     15 KB
-app/libs/library-0.14.0.aar    44 MB
-app/libs/ffmpeg-0.14.0.aar     59 MB
+app/libs/common-0.14.0.aar     15,760 B      44 MB
+app/libs/library-0.14.0.aar    46,009,610 B  43.88 MB
+app/libs/ffmpeg-0.14.0.aar     62,204,615 B  59.32 MB
 ```
 
-它们是 [`youtubedl-android`](https://github.com/yausername/youtubedl-android) 的产物，被 `app/build.gradle.kts` 以 `implementation(files("libs/...aar"))` 本地引用。
+**建议用支持续传的工具下载**，不要用 `gh release download`：
 
-**为什么不在仓库里**：103 MB 让 clone 大到实测失败的程度（`fatal: early EOF` on a 106 MB fetch）。一个拉不下来的仓库等于没有。放 Release 后源码只有 3 MB，clone 秒完成，需要构建的人多一步下载。
+```bash
+aria2c -c -x 8 -s 8 --max-tries=5 --retry-wait=2 \
+  https://github.com/XinwangTao/dsh-media-downloader-android/releases/download/v1.0.0/library-0.14.0.aar
+
+# 或 curl（同样可续传）
+curl -L -C - -O https://github.com/XinwangTao/dsh-media-downloader-android/releases/download/v1.0.0/ffmpeg-0.14.0.aar
+```
+
+实测：`gh release download` 在 35 分钟后以 `stream error: PROTOCOL_ERROR` 失败且不续传；`aria2c -c` 用 21 分钟完整下完，字节数精确一致。
+
+**校验**（SHA256）：
+
+```
+4adaaf38c7ba72cd767457c3a1b1b5dcd326cb2359d554a8a616ed468f1ba5d2  common-0.14.0.aar
+434f573c9c086301a906007a5cd10bb8f75405e5dec3e79d194d40e436058f86  library-0.14.0.aar
+7595b88488c841b7dcded1fb6a1cc62a56fd9b3e9cd3de1784a0f1f418629dbd  ffmpeg-0.14.0.aar
+```
+
+它们是 [`youtubedl-android`](https://github.com/yausername/youtubedl-android) 0.14.0 的产物，被 `app/build.gradle.kts` 以 `implementation(files("libs/...aar"))` 本地引用。
+
+**为什么不在仓库里**：103 MB 让 clone 大到实测失败的程度（`fatal: early EOF` on a 106 MB fetch）。一个拉不下来的仓库等于没有。放 Release 后源码只有 3 MB，clone 约 40 秒，需要构建的人多一步下载。
 
 **为什么用本地 AAR 而不是 jitpack**：jitpack.io 在本项目的开发网络上返回 500，拿不到依赖就构建不了。如果你的网络能访问 jitpack，可以删掉 `app/libs/` 并把 `app/build.gradle.kts` 第 144–146 行的 `implementation(files(...))` 换成 jitpack 坐标。
 
