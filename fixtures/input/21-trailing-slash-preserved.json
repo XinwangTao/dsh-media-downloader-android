@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "21-trailing-slash-preserved",
+  "category": "trailing_punctuation",
+  "provenance": "captured",
+  "provenance_note": "与 fixtures/raw/b_douyin_tikvideo.json 的 request.url 一致（真实短链带结尾斜杠）。",
+  "input": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_extracted_url": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_platform": "douyin",
+  "must_cover": "绝不剥结尾斜杠；等号、和号、百分号、问号、井号、下划线、连字符、波浪号同理保留。这条防止「清理过度」把链接改坏。"
+}

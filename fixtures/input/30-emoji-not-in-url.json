@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "30-emoji-not-in-url",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "该字符既不在白名单（可打印 ASCII 去掉 \"'<>`\\\\）里，也不在实现惯用的黑名单（空白 + \"'<>）里 —— 这正是两套规则的分歧带。黑名单实现会把它吞进 URL 发给第三方。（emoji，U+1F600 在 CJK 区段之外）",
+  "input": "看这个https://v.douyin.com/abc😀tail 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc",
+  "expected_platform": "douyin",
+  "must_cover": "emoji (U+1F600) 必须终止 URL。CJK 截断区段覆盖不到 emoji，只加 CJK 规则仍会泄漏。"
+}

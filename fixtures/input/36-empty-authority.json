@@ -1,0 +1,12 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "36-empty-authority",
+  "category": "share_blob",
+  "provenance": "synthetic",
+  "provenance_note": "构造：`https:///x.com/a`（三斜杠，authority 为空、`x.com` 落在 path 里）。",
+  "input": "https:///x.com/a 看看",
+  "expected_extracted_url": "https:///x.com/a",
+  "expected_platform": "x",
+  "must_cover": "三斜杠形式：authority 为空但 WHATWG 把前导斜杠折叠后 host=x.com，因此**必须提取且 platform=x**。安卓侧的自定义解析器在 authority 为空时直接判 null（审查单 B2 第2个形状），与 WHATWG 不等价。",
+  "head_comment": "被删掉的判据是 authority.isEmpty()，而不是 host 为空——这两者在 WHATWG 下不是一回事。"
+}

@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "01-douyin-share-blob",
+  "category": "share_blob",
+  "provenance": "captured",
+  "provenance_note": "来自 verification/baseline-sharetext.md 的真实分享原文（captain 在真机上复现时采集），逐字未改。",
+  "input": "5.89 复制打开抖音，看看【The wang的作品】大肥鱼AI助力，一张图就能画PCB✨ 我用大肥鱼A... https://v.douyin.com/wbFtQ58c5NI/ :6pm 05/26 Q@K.Ji kcN:/",
+  "expected_extracted_url": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_platform": "douyin",
+  "must_cover": "最高频路径：用户复制分享 → 整段粘贴。原文以 `5.89` 开头，任何 `^https?://` 锚定预检都会在这里判错。"
+}

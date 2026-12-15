@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "02-tiktok-share-blob",
+  "category": "share_blob",
+  "provenance": "synthetic",
+  "provenance_note": "按 TikTok 分享文案的真实形态构造（数字.数字 + 文案 + 链接 + :时间 日期），非实测采集。",
+  "input": "7.43 复制打开抖音，看看【creator的作品】这个转场太好看了吧😭 https://www.tiktok.com/@creator/video/7113000000000000000?_r=1&_t=8abcdEFG :6pm 05/26",
+  "expected_extracted_url": "https://www.tiktok.com/@creator/video/7113000000000000000?_r=1&_t=8abcdEFG",
+  "expected_platform": "tiktok",
+  "must_cover": "同一形态的另一平台；URL 自带 `?`/`&` 查询串，尾随的是空格而非标点。"
+}

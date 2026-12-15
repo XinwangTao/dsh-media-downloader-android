@@ -1,0 +1,12 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "13-closing-closer-stripped",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 以成对括号结尾（维基式路径）。",
+  "input": "https://en.wikipedia.org/wiki/Foo_(bar)",
+  "expected_extracted_url": "https://en.wikipedia.org/wiki/Foo_(bar",
+  "expected_platform": "unknown",
+  "must_cover": "captain 裁决：尾部右括号无条件剥离（)] }> 四种）。已知取舍：成对括号的维基式路径会被剥成 Foo_(bar，即丢失结尾括号；短视频平台不存在此类 URL，换取两侧实现只需一行字符集、不会写偏。",
+  "accepted_loss": "本用例刻意钉住「剥离」这一选择，防止有人顺手改成「保留配对括号」，从而与 Kotlin 侧产生分歧。"
+}

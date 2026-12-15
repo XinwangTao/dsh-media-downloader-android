@@ -1,0 +1,154 @@
+{
+  "schema_version": "resolve-result/v1",
+  "ok": true,
+  "source_url": "https://www.douyin.com/note/7716565742293000379",
+  "platform": "douyin",
+  "id": "7716565742293000379",
+  "title": "图文：多张独立图片（构造样本）",
+  "author": null,
+  "duration_s": null,
+  "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaEfXQ8Ggx1Ya0zAzLEQ17lNDeUWMJgIegnBL~tplv-dy-360p.webp",
+  "assets": [
+    {
+      "group": 0,
+      "role": "main",
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 1",
+      "labels": [
+        "图片 1"
+      ],
+      "ext": "webp",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/oMaEfXQ8Ggx1Ya0zAzLEQ17lNDeUWMJgIegnBL~tplv-dy-3600.webp",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_1.webp",
+      "suggested_filename": "douyin_7716565742293000379_1.webp",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "group": 1,
+      "role": "main",
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 2",
+      "labels": [
+        "图片 2"
+      ],
+      "ext": "webp",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/pQ7bT2nLmK9vX4wR8sY1uZ3aC5dE6fG7hJ0iK2lM~tplv-dy-3600.webp",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_2.webp",
+      "suggested_filename": "douyin_7716565742293000379_2.webp",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "group": 2,
+      "role": "main",
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 3",
+      "labels": [
+        "图片 3"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/rS4tU8vW2xY6zA0bC4dE8fG2hJ6kL0mN4oP8qR2s~tplv-dy-3600.jpeg",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_3.jpeg",
+      "suggested_filename": "douyin_7716565742293000379_3.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "group": 3,
+      "role": "main",
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 4",
+      "labels": [
+        "图片 4"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/tV7wX1yZ5aB9cD3eF7gH1iJ5kL9mN3oP7qR1sT5u~tplv-dy-3600.jpg",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_4.jpg",
+      "suggested_filename": "douyin_7716565742293000379_4.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    }
+  ],
+  "provider": "tikvideo.api/ajaxSearch",
+  "provider_chain": [
+    {
+      "provider": "tikvideo.api/ajaxSearch",
+      "host": "tikvideo.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "ok",
+      "error_code": null,
+      "elapsed_ms": null,
+      "snapshot_ref": null
+    }
+  ],
+  "resolved_at": "2026-12-09T04:06:27.531Z",
+  "expires_at": null,
+  "ttl_s": null,
+  "assets_stats": {
+    "renditions": 0,
+    "anchors_total": 4,
+    "anchors_media": 4,
+    "assets_distinct": 4,
+    "deduped": 0,
+    "entity_decoded_hrefs": 0
+  },
+  "warnings": [],
+  "synthetic": true,
+  "provenance": {
+    "why": "覆盖 CONTRACT.md §5.4 的多资源分支（图集）：每个列表元素各自一个 group，互不为档位。",
+    "not_real": "图片 URL 与字节数是按抖音 CDN 真实路径形状手写的；本机抓不到抖音图文帖（无真实分享链接，且 web_search 不可用）。没有任何一个字节被下载或校验过。",
+    "shape_from": "host/路径形状取自 fixtures/raw/b_douyin_tikvideo.json 里真实出现的 douyinpic.com 与 zjcdn.com 路径；assets 字段集合取自 fixtures/positive/a_x.json（同一 schema 版本）。",
+    "enforces": "§5.4：不同 group = 独立资源，可并列下载；图集每张图的 group 必须互不相同，且没有任何一张是 role=cover。",
+    "if_this_ever_becomes_real": "删掉本文件，用 capture.mjs 抓真实图文帖，带真实 snapshot_ref。",
+    "gate_note": "validate.mjs 对 synthetic 跳过 parity，但会强制 asset-grouping 检查（group 唯一性 / role 无 cover / ext 合法性）。"
+  }
+}

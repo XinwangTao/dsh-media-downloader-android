@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "08-trailing-cjk-punctuation",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 后紧跟中文逗号与散文，无空格分隔。",
+  "input": "https://v.douyin.com/xxx/，快看这个",
+  "expected_extracted_url": "https://v.douyin.com/xxx/",
+  "expected_platform": "douyin",
+  "must_cover": "中文标点与散文不得进入 URL。既有安卓实现此处会返回 `https://v.douyin.com/xxx/，快看这个` —— 等于把用户中文发给第三方。"
+}

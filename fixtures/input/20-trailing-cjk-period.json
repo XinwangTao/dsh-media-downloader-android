@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "20-trailing-cjk-period",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 后紧跟中文句号，无空格。",
+  "input": "视频在这里https://v.douyin.com/abc111/。",
+  "expected_extracted_url": "https://v.douyin.com/abc111/",
+  "expected_platform": "douyin",
+  "must_cover": "中文句号是终止符（由字符集保证），且不得残留到 URL 尾部。"
+}

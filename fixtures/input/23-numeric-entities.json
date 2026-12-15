@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "23-numeric-entities",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：数字字符引用 `&#38;`（= &）与 `&#160;`（= nbsp）出现在 URL 内/后。",
+  "input": "https://x.com/a?b=1&#38;c=2&#160;尾巴",
+  "expected_extracted_url": "https://x.com/a?b=1&c=2",
+  "expected_platform": "x",
+  "must_cover": "数字引用同样要解：`&#38;`→`&`，`&#160;`→U+00A0（终止符）。只解命名实体会在这里漏。"
+}

@@ -108,7 +108,10 @@ class ContractParityTest {
 
     @Test
     fun `bundled measurements asset is a verbatim copy of the fixture`() {
-        val bundled = File(repoRoot, "android-app/app/src/main/assets/measurements.json")
+        // modulePath, not a hard-coded "android-app/" prefix: this suite runs both
+        // from the workspace (module one level down) and from a standalone clone
+        // (module is the root). See TestPaths.kt.
+        val bundled = modulePath(repoRoot, "app/src/main/assets/measurements.json")
         assertTrue("asset missing: ${bundled.path}", bundled.exists())
         assertEquals(
             File(repoRoot, "fixtures/measurements.json").readText().trim(),

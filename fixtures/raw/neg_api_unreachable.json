@@ -1,0 +1,24 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_api_unreachable",
+  "case_kind": "negative",
+  "platform": null,
+  "expect_error": "NETWORK_UNREACHABLE",
+  "request": {
+    "url": "https://x.com/0xKapri/status/2128999229636891005",
+    "transport": "POST https://xdown.app.invalid/api/ajaxSearch",
+    "headers_required": [
+      "User-Agent",
+      "X-Requested-With: XMLHttpRequest",
+      "Referer",
+      "Origin",
+      "Content-Type"
+    ]
+  },
+  "captured_at": "2026-12-09T04:08:29.064Z",
+  "rate_limit_ms": 1100,
+  "note": "provider host does not resolve -> the chain must fall through, not throw",
+  "observed_error": "NETWORK_UNREACHABLE",
+  "observed_message": "cannot reach xdown.app.invalid: ENOTFOUND"
+}

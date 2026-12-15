@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "03-x-share-blob",
+  "category": "share_blob",
+  "provenance": "synthetic",
+  "provenance_note": "X 链接本身是真实的（与 fixtures/raw/a_x_xdown.json 同一个 status id），前后包裹文字为构造。",
+  "input": "看这个机器人太离谱了 https://x.com/0xKapri/status/2128999229636891005?s=20 转推一下",
+  "expected_extracted_url": "https://x.com/0xKapri/status/2128999229636891005?s=20",
+  "expected_platform": "x",
+  "must_cover": "URL 前后都有中文；含 `?s=20` 分享参数，必须原样保留。"
+}

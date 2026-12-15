@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "06-no-url",
+  "category": "no_url",
+  "provenance": "captured",
+  "provenance_note": "对应 baseline 用例 D（实测 INVALID_URL、0 请求）。",
+  "input": "这是一段没有链接的中文，只有描述和表情😀🎬",
+  "expected_extracted_url": null,
+  "expected_platform": null,
+  "must_cover": "纯文本必须得到 null —— 这是\"0 网络请求\"得以成立的前提，修复后必须保持。"
+}

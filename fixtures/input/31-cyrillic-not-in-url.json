@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "31-cyrillic-not-in-url",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "该字符既不在白名单（可打印 ASCII 去掉 \"'<>`\\\\）里，也不在实现惯用的黑名单（空白 + \"'<>）里 —— 这正是两套规则的分歧带。黑名单实现会把它吞进 URL 发给第三方。（西里尔文）",
+  "input": "看这个https://v.douyin.com/abcаtail 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc",
+  "expected_platform": "douyin",
+  "must_cover": "西里尔文 а (U+0430) 必须终止 URL。同 emoji：不在任何 CJK 区段内。"
+}

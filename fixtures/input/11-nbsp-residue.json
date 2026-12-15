@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "11-nbsp-residue",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：`&nbsp;` 实体残留在 URL 之后（真实站点曾出现 5 处，见 fixtures/EVIDENCE.md §4.2）。",
+  "input": "https://v.douyin.com/xxx/&nbsp;&nbsp;结尾文字",
+  "expected_extracted_url": "https://v.douyin.com/xxx/",
+  "expected_platform": "douyin",
+  "must_cover": "`&nbsp;` 必须先解码再匹配；否则 `&nbsp;` 会被 ASCII 字符集当成 URL 的一部分。"
+}

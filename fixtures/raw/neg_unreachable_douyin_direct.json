@@ -1,0 +1,22 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_unreachable_douyin_direct",
+  "case_kind": "negative",
+  "platform": null,
+  "expect_error": "NETWORK_UNREACHABLE",
+  "request": {
+    "url": "https://v.douyin.com/wbFtQ58c5NI/",
+    "transport": "GET https://v.douyin.com/wbFtQ58c5NI/",
+    "headers_required": [
+      "User-Agent"
+    ]
+  },
+  "captured_at": "2026-12-09T04:07:59.246Z",
+  "rate_limit_ms": 1100,
+  "note": "v.douyin.com is not reachable from this host; P2/P3 unavailable here",
+  "observed_error": "NETWORK_UNREACHABLE",
+  "observed_cause": null,
+  "observed_message": "cannot reach v.douyin.com: The operation was aborted due to timeout",
+  "elapsed_budget_ms": 8000
+}

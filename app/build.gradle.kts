@@ -107,19 +107,27 @@ kotlin {
     }
 }
 
-// The parity/input tests read `fixtures/` and `contracts/` from the repo root,
-// i.e. files OUTSIDE this module. Gradle does not watch those by default, so
-// editing a corpus case left the test task UP-TO-DATE and the suite reported
-// green without running — a false green observed during review item B1.
-// Declaring them as task inputs forces a re-run whenever the corpus changes.
-val repoRootDir: File = rootProject.projectDir.parentFile
+// The parity/input tests read `fixtures/` and `contracts/` at the repo root, i.e.
+// files OUTSIDE this module. Gradle does not watch those by default, so editing a
+// corpus case left the test task UP-TO-DATE and the suite reported green without
+// running — a false green observed during review item B1. Declaring them as task
+// inputs forces a re-run whenever the corpus changes.
+//
+// This module is the repo root when checked out standalone. In the workspace it
+// was developed in, it sat one level down and the corpus lived in the parent; that
+// layout made the test task depend on a directory no clone would have, so the
+// lookup now prefers the module itself and only falls back to the parent.
+private val corpusRoot: File = listOf(rootProject.projectDir, rootProject.projectDir.parentFile)
+    .firstOrNull { File(it, "fixtures/input").isDirectory && File(it, "contracts/CONTRACT.md").exists() }
+    ?: rootProject.projectDir
+
 tasks.withType<Test>().configureEach {
-    inputs.dir(File(repoRootDir, "fixtures/input")).withPropertyName("inputCorpus")
-    inputs.dir(File(repoRootDir, "fixtures/positive")).withPropertyName("positiveCorpus")
-    inputs.dir(File(repoRootDir, "fixtures/negative")).withPropertyName("negativeCorpus")
-    inputs.dir(File(repoRootDir, "fixtures/raw")).withPropertyName("rawSnapshots")
-    inputs.file(File(repoRootDir, "contracts/CONTRACT.md")).withPropertyName("contractDoc")
-    inputs.file(File(repoRootDir, "fixtures/measurements.json")).withPropertyName("measurements")
+    inputs.dir(File(corpusRoot, "fixtures/input")).withPropertyName("inputCorpus")
+    inputs.dir(File(corpusRoot, "fixtures/positive")).withPropertyName("positiveCorpus")
+    inputs.dir(File(corpusRoot, "fixtures/negative")).withPropertyName("negativeCorpus")
+    inputs.dir(File(corpusRoot, "fixtures/raw")).withPropertyName("rawSnapshots")
+    inputs.file(File(corpusRoot, "contracts/CONTRACT.md")).withPropertyName("contractDoc")
+    inputs.file(File(corpusRoot, "fixtures/measurements.json")).withPropertyName("measurements")
 }
 
 dependencies {

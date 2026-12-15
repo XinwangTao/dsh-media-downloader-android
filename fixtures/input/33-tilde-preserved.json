@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "33-tilde-preserved",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "白名单上界字符，必须保留。",
+  "input": "看这个https://v.douyin.com/abc~tail 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc~tail",
+  "expected_platform": "douyin",
+  "must_cover": "`~` (U+007E) 必须**保留**：白名单边界，证明没写过头。"
+}

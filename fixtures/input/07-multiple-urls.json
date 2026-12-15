@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "07-multiple-urls",
+  "category": "multi_url",
+  "provenance": "synthetic",
+  "provenance_note": "构造：两个合法链接由空格分隔，第一个为准。",
+  "input": "https://v.douyin.com/aaa111/ 和 https://x.com/0xKapri/status/2128999229636891005",
+  "expected_extracted_url": "https://v.douyin.com/aaa111/",
+  "expected_platform": "douyin",
+  "must_cover": "取**第一个**匹配。URL 自身可能内嵌 `?`/`&`/`%2F`，越靠后的越可能是噪音。"
+}

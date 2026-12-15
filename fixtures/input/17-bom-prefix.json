@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "17-bom-prefix",
+  "category": "whitespace",
+  "provenance": "synthetic",
+  "provenance_note": "构造：U+FEFF BOM 出现在文本开头（Windows 剪贴板/文件粘贴常见）。",
+  "input": "﻿https://v.douyin.com/abc111/",
+  "expected_extracted_url": "https://v.douyin.com/abc111/",
+  "expected_platform": "douyin",
+  "must_cover": "BOM 在 URL 之前不影响提取；在 URL 之后则是终止符。"
+}

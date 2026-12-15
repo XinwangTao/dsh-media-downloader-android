@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "38-empty-scheme-then-url",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：一个没有 body 的 scheme 后跟真链接（审查单 P05 的原样输入）。",
+  "input": "https:// https://x.com/a",
+  "expected_extracted_url": null,
+  "expected_platform": null,
+  "must_cover": "**P05 裁决：保持 null**。§11.2 第2步\"取第一个 scheme\"+第5步长度判定 ⇒ 第一个 scheme 无 body 即失败，**不继续向后搜索**。理由：全函数、无无界重扫、畸形输入 0 请求最安全。两侧当前都返回 URL，**都需改**——\"两侧一致\"不是契约依据。替代记录于\"已知限制 #3\"。"
+}

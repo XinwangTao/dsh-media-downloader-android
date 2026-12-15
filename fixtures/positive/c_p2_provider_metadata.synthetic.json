@@ -1,0 +1,116 @@
+{
+  "schema_version": "resolve-result/v1",
+  "ok": true,
+  "synthetic": true,
+  "provenance": {
+    "why": "Covers quality_source=provider-metadata (P2 yt-dlp / P3 embedded JSON), a code path that cannot produce a real sample from this host.",
+    "not_real": "Every asset URL, id and byte figure below is hand-written. Nothing here was fetched, probed or verified; P2 (yt-dlp) and P3 (native scrape) are unreachable from this host (CONTRACT.md §8), so no genuine snapshot exists to derive from.",
+    "shape_from": "Structure copied from fixtures/positive/a_x.json (same platform, same provider-chain vocabulary); the geometry is invented but internally consistent.",
+    "enforces": "CONTRACT.md §4.1 tier 3: quality comes from the provider's declared frame geometry, carries a mandatory QUALITY_FROM_PROVIDER_METADATA warning, and must not be dressed up as measured or derived-url.",
+    "if_this_ever_becomes_real": "Delete this file. A genuine P2/P3 sample must go through capture.mjs + measure-fixtures.mjs and carry a real snapshot_ref.",
+    "gate_note": "validate.mjs skips the parity re-derivation for synthetic fixtures (there is nothing to replay) and instead enforces that no measurement evidence is claimed."
+  },
+  "source_url": "https://x.com/0xKapri/status/2128999229636891005",
+  "platform": "x",
+  "id": "2128999229636891005",
+  "title": "Si siempre quisiste saber que robots usan las fabricas, ve esto.",
+  "author": null,
+  "duration_s": 25,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2128998860131299328/img/qf-bxKafZMNDLvdb.jpg",
+  "assets": [
+    {
+      "quality": 720,
+      "quality_source": "provider-metadata",
+      "label": "yt-dlp 137 720p mp4",
+      "labels": ["yt-dlp 137 720p mp4"],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/kY3Zzvhg3huy9D-y.mp4?tag=29",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/kY3Zzvhg3huy9D-y.mp4?tag=29",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": null,
+      "suggested_filename": "2128999229636891005_720p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": true,
+      "label_quality_hint": 720,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "yt-dlp 140 audio m4a",
+      "labels": ["yt-dlp 140 audio m4a"],
+      "ext": "m4a",
+      "bytes": null,
+      "url": "https://video.twimg.com/amplify_video/2128998860131299328/aud/140.m4a?tag=29",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/aud/140.m4a?tag=29",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": null,
+      "suggested_filename": "2128999229636891005_audio.m4a",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": null,
+      "ttl_s": null,
+      "measures": null,
+      "verified": null
+    }
+  ],
+  "provider": "yt-dlp",
+  "provider_chain": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "unreachable",
+      "error_code": "NETWORK_UNREACHABLE",
+      "elapsed_ms": null,
+      "snapshot_ref": null,
+      "note": "synthetic: stands in for a P1 transport failure, which is what makes P2 reachable"
+    },
+    {
+      "provider": "yt-dlp",
+      "host": null,
+      "endpoint": null,
+      "outcome": "ok",
+      "error_code": null,
+      "elapsed_ms": null,
+      "snapshot_ref": null,
+      "note": "synthetic: yt-dlp 2026.12.06 cannot reach x.com from this host (10054), so this success is invented"
+    }
+  ],
+  "resolved_at": "2026-12-09T12:50:00Z",
+  "expires_at": null,
+  "ttl_s": null,
+  "assets_stats": {
+    "renditions": 2,
+    "anchors_total": 0,
+    "anchors_media": 0,
+    "assets_distinct": 2,
+    "deduped": 0,
+    "entity_decoded_hrefs": 0,
+    "gateway_assets": 0,
+    "direct_assets": 2
+  },
+  "warnings": [
+    {
+      "code": "QUALITY_FROM_PROVIDER_METADATA",
+      "message": "quality 720 comes from the provider's declared frame geometry (yt-dlp format 137: width=1280, height=720), not a container probe and not the URL path — CONTRACT §4.1 tier 3",
+      "asset_label": "yt-dlp 137 720p mp4"
+    },
+    {
+      "code": "SYNTHETIC_FIXTURE",
+      "message": "hand-written sample: no request was made, no bytes exist, no measurement was taken",
+      "asset_label": null
+    }
+  ]
+}

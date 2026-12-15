@@ -1,0 +1,36 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_unsupported_localized",
+  "case_kind": "negative",
+  "platform": "x",
+  "expect_error": null,
+  "expect_outcome": "skipped",
+  "request": {
+    "url": "https://x.com/0xKapri/status/2128999229636891005",
+    "transport": "POST https://tikvideo.app/api/ajaxSearch",
+    "headers_required": [
+      "User-Agent",
+      "X-Requested-With: XMLHttpRequest",
+      "Referer",
+      "Origin",
+      "Content-Type"
+    ]
+  },
+  "captured_at": "2026-12-09T08:10:00Z",
+  "rate_limit_ms": 1100,
+  "synthetic": true,
+  "provenance": {
+    "why": "钉住 §3.4.1 的判据：判定只看 statusCode 与输入 host 的平台覆盖，p 与 msg 都不参与。",
+    "not_real": "上游真实报文是英文。此处只把 msg 换成中文、并保留一个 p 字段，其余与实测一致；不是新采集。",
+    "shape_from": "实测 326 响应结构，见 fixtures/raw/neg_api_unreachable.json 同批采集的 tikvideo 报文。"
+  },
+  "note": "p 与 msg 都不影响判定：即便 msg 本地化、p 取值离谱，结果仍然是 skipped。",
+  "http_status": 200,
+  "upstream_json": {
+    "status": "ok",
+    "statusCode": 326,
+    "p": "twitter",
+    "msg": "该链接属于 Twitter（X），请使用 xdown.app 下载此内容。"
+  }
+}

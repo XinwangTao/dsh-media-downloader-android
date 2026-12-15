@@ -1,0 +1,251 @@
+{
+  "schema_version": "resolve-result/v1",
+  "ok": true,
+  "source_url": "https://x.com/0xKapri/status/2128999229636891005",
+  "platform": "x",
+  "id": "2128999229636891005",
+  "title": "Si siempre quisiste saber que robots usan las fabricas, ve esto.Hice KL-002 con Claude: un robot que agarra piezas que llegan torcidas y las deja derechitas para la empacadora.Cómo funciona la demo:→ Una banda trae las piezas sueltas y torcidas→ Una cámara ve cada pieza y",
+  "author": null,
+  "duration_s": 25,
+  "cover": "https://pbs.twimg.com/amplify_video_thumb/2128998860131299328/img/qf-bxKafZMNDLvdb.jpg",
+  "assets": [
+    {
+      "quality": 2160,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (3050p)",
+      "labels": [
+        "Download MP4 (3050p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMjE2MHgzMDUwL1NCX3J4VVpTaFVxYUthbXIubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwX1NCX3J4VVpTaFVxYUthbXJfMzA1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/2160x3050/SB_rxUZShUqaKamr.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMjE2MHgzMDUwL1NCX3J4VVpTaFVxYUthbXIubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwX1NCX3J4VVpTaFVxYUthbXJfMzA1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_SB_rxUZShUqaKamr_3050p.mp4",
+      "suggested_filename": "XDown.app_SB_rxUZShUqaKamr_3050p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 3050,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": 1080,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (1524p)",
+      "labels": [
+        "Download MP4 (1524p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMTA4MHgxNTI0LzZmYURwa3R3Qi16YzcxQlcubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwXzZmYURwa3R3Qi16YzcxQldfMTUyNHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/1080x1524/6faDpktwB-zc71BW.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMTA4MHgxNTI0LzZmYURwa3R3Qi16YzcxQlcubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwXzZmYURwa3R3Qi16YzcxQldfMTUyNHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_6faDpktwB-zc71BW_1524p.mp4",
+      "suggested_filename": "XDown.app_6faDpktwB-zc71BW_1524p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 1524,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": 720,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (1016p)",
+      "labels": [
+        "Download MP4 (1016p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvNzIweDEwMTYvYUlrUnhnSW9SNzNvczRiNi5tcDQ_dGFnPTI5IiwiZmlsZW5hbWUiOiJYRG93bi5hcHBfYUlrUnhnSW9SNzNvczRiNl8xMDE2cC5tcDQiLCJuYmYiOjE3OTY3ODkyMDcsImV4cCI6MTc5Njc5MjgwNywiaWF0IjoxNzk2Nzg5MjA3fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/720x1016/aIkRxgIoR73os4b6.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvNzIweDEwMTYvYUlrUnhnSW9SNzNvczRiNi5tcDQ_dGFnPTI5IiwiZmlsZW5hbWUiOiJYRG93bi5hcHBfYUlrUnhnSW9SNzNvczRiNl8xMDE2cC5tcDQiLCJuYmYiOjE3OTY3ODkyMDcsImV4cCI6MTc5Njc5MjgwNywiaWF0IjoxNzk2Nzg5MjA3fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_aIkRxgIoR73os4b6_1016p.mp4",
+      "suggested_filename": "XDown.app_aIkRxgIoR73os4b6_1016p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 1016,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": 480,
+      "quality_source": "measured",
+      "label": "Download MP4 (676p)",
+      "labels": [
+        "Download MP4 (676p)"
+      ],
+      "ext": "mp4",
+      "bytes": 1638847,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvNDgweDY3Ni9rWTNaenZoZzNodXk5RC15Lm1wND90YWc9MjkiLCJmaWxlbmFtZSI6IlhEb3duLmFwcF9rWTNaenZoZzNodXk5RC15XzY3NnAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/480x676/kY3Zzvhg3huy9D-y.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvNDgweDY3Ni9rWTNaenZoZzNodXk5RC15Lm1wND90YWc9MjkiLCJmaWxlbmFtZSI6IlhEb3duLmFwcF9rWTNaenZoZzNodXk5RC15XzY3NnAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_kY3Zzvhg3huy9D-y_676p.mp4",
+      "suggested_filename": "XDown.app_kY3Zzvhg3huy9D-y_676p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 676,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": {
+        "width": 480,
+        "height": 676,
+        "quality": 480,
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "container": "mov,mp4,m4a,3gp,3g2,mj2",
+        "duration_s": 25,
+        "bit_rate": 524431,
+        "has_audio": true
+      },
+      "verified": {
+        "at": "2026-12-09T04:08:49Z",
+        "http_status": 200,
+        "content_type": null,
+        "declared_length": null,
+        "bytes": 1638847,
+        "sha256": "aa8641750514109dd5eb783d28ae780c450c7b02d9d6ea3700703b0b3156c91a",
+        "magic": [
+          {
+            "ext": "mp4",
+            "name": "ftyp",
+            "at": 4
+          }
+        ],
+        "playable": true,
+        "measures": {
+          "width": 480,
+          "height": 676,
+          "quality": 480,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration_s": 25,
+          "bit_rate": 524431,
+          "has_audio": true
+        }
+      }
+    },
+    {
+      "quality": 320,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (450p)",
+      "labels": [
+        "Download MP4 (450p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMzIweDQ1MC9YcXlBbUsxMUpyQnViZnFyLm1wND90YWc9MjkiLCJmaWxlbmFtZSI6IlhEb3duLmFwcF9YcXlBbUsxMUpyQnViZnFyXzQ1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/320x450/XqyAmK11JrBubfqr.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMzIweDQ1MC9YcXlBbUsxMUpyQnViZnFyLm1wND90YWc9MjkiLCJmaWxlbmFtZSI6IlhEb3duLmFwcF9YcXlBbUsxMUpyQnViZnFyXzQ1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_XqyAmK11JrBubfqr_450p.mp4",
+      "suggested_filename": "XDown.app_XqyAmK11JrBubfqr_450p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 450,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "role": "cover",
+      "label": "Download Photo",
+      "labels": [
+        "Download Photo"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vYW1wbGlmeV92aWRlb190aHVtYi8yMTI4OTk4ODYwMTMxMjk5MzI4L2ltZy9xZi1ieEthZlpNTkRMdmRiLmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX3FmLWJ4S2FmWk1OREx2ZGIuanBnIiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://pbs.twimg.com/amplify_video_thumb/2128998860131299328/img/qf-bxKafZMNDLvdb.jpg",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vYW1wbGlmeV92aWRlb190aHVtYi8yMTI4OTk4ODYwMTMxMjk5MzI4L2ltZy9xZi1ieEthZlpNTkRMdmRiLmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX3FmLWJ4S2FmWk1OREx2ZGIuanBnIiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_qf-bxKafZMNDLvdb.jpg",
+      "suggested_filename": "XDown.app_qf-bxKafZMNDLvdb.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    }
+  ],
+  "provider": "xdown.api/ajaxSearch",
+  "provider_chain": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "ok",
+      "elapsed_ms": null,
+      "snapshot_ref": "fixtures/raw/a_x_xdown.json",
+      "note": "assets=6 distinct, deduped=0"
+    }
+  ],
+  "resolved_at": "2026-12-09T04:06:27.531Z",
+  "expires_at": "2026-12-09T05:06:47Z",
+  "ttl_s": 3600,
+  "assets_stats": {
+    "anchors_total": 8,
+    "anchors_media": 6,
+    "assets_distinct": 6,
+    "deduped": 0,
+    "entity_decoded_hrefs": 0,
+    "gateway_assets": 6,
+    "direct_assets": 0
+  },
+  "warnings": [
+    {
+      "code": "LABEL_USES_LONG_SIDE",
+      "message": "\"Download MP4 (3050p)\" advertises 3050 but the frame short side is 2160",
+      "asset_label": "Download MP4 (3050p)"
+    },
+    {
+      "code": "LABEL_USES_LONG_SIDE",
+      "message": "\"Download MP4 (1524p)\" advertises 1524 but the frame short side is 1080",
+      "asset_label": "Download MP4 (1524p)"
+    },
+    {
+      "code": "LABEL_USES_LONG_SIDE",
+      "message": "\"Download MP4 (1016p)\" advertises 1016 but the frame short side is 720",
+      "asset_label": "Download MP4 (1016p)"
+    },
+    {
+      "code": "LABEL_USES_LONG_SIDE",
+      "message": "\"Download MP4 (676p)\" advertises 676 but the frame short side is 480",
+      "asset_label": "Download MP4 (676p)"
+    },
+    {
+      "code": "LABEL_USES_LONG_SIDE",
+      "message": "\"Download MP4 (450p)\" advertises 450 but the frame short side is 320",
+      "asset_label": "Download MP4 (450p)"
+    }
+  ]
+}

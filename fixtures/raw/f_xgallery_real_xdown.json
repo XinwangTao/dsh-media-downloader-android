@@ -1,0 +1,34 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "f_xgallery_real_xdown",
+  "case_kind": "positive",
+  "platform": "x",
+  "expect_error": null,
+  "request": {
+    "url": "https://x.com/Jinsheng_0_0/status/2115629625523236971/photo/2?s=19",
+    "transport": "POST https://xdown.app/api/ajaxSearch",
+    "headers_required": [
+      "User-Agent",
+      "X-Requested-With: XMLHttpRequest",
+      "Referer",
+      "Origin",
+      "Content-Type"
+    ]
+  },
+  "captured_at": "2026-12-10T05:21:00.000Z",
+  "rate_limit_ms": 1100,
+  "note": "真实图集：2 张独立图片（不是档位）。★ 关键：纯图集没有视频缩略图，cover 取到的第一个 <img> 就是第 1 张内容图本身。",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "latency_ms": null,
+  "upstream_json": {
+    "status": "ok",
+    "data": "    <div class=\"video-data\">\r\n        <div class=\"photo-list\">\r\n            <ul class=\"download-box\">\r\n                    <li>\r\n                        <div class=\"download-items\">\r\n                            <div class=\"download-items__thumb\">\r\n                                <img src=\"https://pbs.twimg.com/media/HVw57RTboAAu1Iy.jpg\" alt=\"xdown\">\r\n                            </div>\r\n                            <div class=\"download-items__btn\">\r\n                                <a onclick=\"showAd()\" href=\"https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSVGJvQUF1MUl5LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UlRib0FBdTFJeS5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\" class=\"abutton is-success is-fullwidth  btn-premium mt-3\" rel=\"nofollow\" title=\"Download Photo\"><span><i class=\"icon icon-download\"></i><span>Download Photo</span></span></a>\r\n                            </div>\r\n                        </div>\r\n                    </li>\r\n                    <li>\r\n                        <div class=\"download-items\">\r\n                            <div class=\"download-items__thumb\">\r\n                                <img src=\"https://pbs.twimg.com/media/HVw57RDacAAo9_8.jpg\" alt=\"xdown\">\r\n                            </div>\r\n                            <div class=\"download-items__btn\">\r\n                                <a onclick=\"showAd()\" href=\"https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSRGFjQUFvOV84LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UkRhY0FBbzlfOC5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\" class=\"abutton is-success is-fullwidth  btn-premium mt-3\" rel=\"nofollow\" title=\"Download Photo\"><span><i class=\"icon icon-download\"></i><span>Download Photo</span></span></a>\r\n                            </div>\r\n                        </div>\r\n                    </li>\r\n            </ul>\r\n        </div>\r\n    </div>\r\n<a class=\"button is-dark is-fullwidth more-video\" href=\"/\">Download more videos</a>\r\n<input type=\"hidden\" id=\"TwitterId\" value=\"2115629625523236971\" />\r\n<script>\r\n    k_url_convert = \"https://s1.twcdn.net/api/json/convert\";\r\n    k_exp = \"1796883756\";\r\n    k_token = \"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\";\r\n</script>\r\n\r\n"
+  },
+  "provenance": {
+    "real_capture": "真实抓取自 xdown.app /api/ajaxSearch；原始响应经脱敏（JWT 签名段置 A×43）后存档于 verification/evidence/x-gallery-real-2026-12-10/upstream-data.html。",
+    "why_real": "这条语料的唯一价值在于它是**真实数据**：合成语料按假设构造，假设里没有「纯图集时 cover 指向内容图」这种情况，因此 §5.4.2 的缺陷在合成样本上全绿、在真实数据上会吃掉用户的一张图。",
+    "captured_by": "captain（2026-12-10 13:21），脱敏后在 verification/ 存档；prober 只读取用。"
+  }
+}

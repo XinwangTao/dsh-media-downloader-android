@@ -1,0 +1,28 @@
+{
+  "schema_version": "resolve-error/v1",
+  "ok": false,
+  "source_url": "https://x.com/0xKapri/status/1000000000000000000",
+  "failure_stage": "resolve",
+  "error": {
+    "code": "NOT_FOUND",
+    "message": "Video not found. Maybe the video is private or blocked.",
+    "retryable": false,
+    "hint": "private_or_deleted",
+    "details": {
+      "replay_of": "fixtures/raw/neg_notfound_xdown.json",
+      "upstream_status_code": 404
+    }
+  },
+  "attempts": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "error",
+      "error_code": "NOT_FOUND",
+      "elapsed_ms": null,
+      "snapshot_ref": "fixtures/raw/neg_notfound_xdown.json"
+    }
+  ],
+  "failed_at": "2026-12-09T04:18:28.444Z"
+}

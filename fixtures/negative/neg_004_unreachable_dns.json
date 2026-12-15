@@ -1,0 +1,28 @@
+{
+  "schema_version": "resolve-error/v1",
+  "ok": false,
+  "source_url": "https://v.douyin.invalid/abc",
+  "failure_stage": "resolve",
+  "error": {
+    "code": "NETWORK_UNREACHABLE",
+    "message": "cannot reach v.douyin.invalid: ENOTFOUND",
+    "retryable": true,
+    "hint": "ENOTFOUND",
+    "details": {
+      "replay_of": "fixtures/raw/neg_unreachable_bogus_tld.json",
+      "elapsed_budget_ms": 8000
+    }
+  },
+  "attempts": [
+    {
+      "provider": "native.tiktok",
+      "host": "v.douyin.invalid",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "unreachable",
+      "error_code": "NETWORK_UNREACHABLE",
+      "elapsed_ms": 8000,
+      "snapshot_ref": "fixtures/raw/neg_unreachable_bogus_tld.json"
+    }
+  ],
+  "failed_at": "2026-12-09T04:18:28.741Z"
+}

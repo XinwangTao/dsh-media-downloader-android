@@ -28,10 +28,11 @@ import org.junit.Test
 class LifecycleWiringTest {
 
     private val source: String by lazy {
-        val root = findRepoRoot()
-        val file = File(
-            root,
-            "android-app/app/src/main/java/com/shortvideo/downloader/MainActivity.kt",
+        // modulePath handles both checkout shapes; a hard-coded "android-app/"
+        // prefix pointed at android-app/android-app/... in a standalone clone.
+        val file = modulePath(
+            findRepoRoot(),
+            "app/src/main/java/com/shortvideo/downloader/MainActivity.kt",
         )
         assertTrue("MainActivity.kt not found at ${file.path}", file.isFile)
         file.readText()

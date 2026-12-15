@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "37-trailing-left-paren",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 直接以一个左括号收尾。",
+  "input": "参考 https://x.com/a( 结尾",
+  "expected_extracted_url": "https://x.com/a(",
+  "expected_platform": "x",
+  "must_cover": "**左括号 `(` 不在剥离表 A 里，必须保留**（审查单 M8）。安卓侧把 `(` 也加进了剥离集，于是 `…/a(` 被剥成 `…/a`，与 §11.2 第4步的清单不一致。用尾部形态才能测出这条——`(` 出现在中间时任何实现都不会动它。"
+}

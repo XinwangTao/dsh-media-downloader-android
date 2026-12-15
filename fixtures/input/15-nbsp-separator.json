@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "15-nbsp-separator",
+  "category": "whitespace",
+  "provenance": "synthetic",
+  "provenance_note": "构造：真实的 U+00A0 字符（非实体）夹在 URL 与后续文本之间。",
+  "input": "https://v.douyin.com/abc111/ 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc111/",
+  "expected_platform": "douyin",
+  "must_cover": "U+00A0 是分隔符。Kotlin 的 \\s 不匹配它，JS 的 \\s 匹配它 —— 这类用例正是本次要钉住的。"
+}

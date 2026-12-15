@@ -1,0 +1,22 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_unreachable_bogus_tld",
+  "case_kind": "negative",
+  "platform": null,
+  "expect_error": "NETWORK_UNREACHABLE",
+  "request": {
+    "url": "https://v.douyin.invalid/abc",
+    "transport": "GET https://v.douyin.invalid/abc",
+    "headers_required": [
+      "User-Agent"
+    ]
+  },
+  "captured_at": "2026-12-09T04:07:59.325Z",
+  "rate_limit_ms": 1100,
+  "note": "DNS never resolves -> fails fast, no upstream load",
+  "observed_error": "NETWORK_UNREACHABLE",
+  "observed_cause": "ENOTFOUND",
+  "observed_message": "cannot reach v.douyin.invalid: ENOTFOUND",
+  "elapsed_budget_ms": 8000
+}

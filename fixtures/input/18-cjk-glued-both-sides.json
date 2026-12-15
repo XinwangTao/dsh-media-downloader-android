@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "18-cjk-glued-both-sides",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 前后都与中文紧贴、无任何空白分隔。",
+  "input": "看这个https://v.douyin.com/abc111/好继续",
+  "expected_extracted_url": "https://v.douyin.com/abc111/",
+  "expected_platform": "douyin",
+  "must_cover": "前贴中文、后贴中文。非空白类实现会把「好继续」吃进 URL；ASCII 白名单两侧都自然截断。"
+}

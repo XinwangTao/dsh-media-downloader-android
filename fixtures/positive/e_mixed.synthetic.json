@@ -1,0 +1,208 @@
+{
+  "schema_version": "resolve-result/v1",
+  "ok": true,
+  "source_url": "https://www.douyin.com/note/7716565742293000379",
+  "platform": "douyin",
+  "id": "7716565742293000379",
+  "title": "混合：1 个视频（多档位）+ 3 张独立图（构造样本）",
+  "author": null,
+  "duration_s": 25,
+  "cover": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaEfXQ8Ggx1Ya0zAzLEQ17lNDeUWMJgIegnBL~tplv-dy-360p.webp",
+  "assets": [
+    {
+      "quality": 2160,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (3050p)",
+      "labels": [
+        "Download MP4 (3050p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMjE2MHgzMDUwL1NCX3J4VVpTaFVxYUthbXIubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwX1NCX3J4VVpTaFVxYUthbXJfMzA1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/2160x3050/SB_rxUZShUqaKamr.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMjE2MHgzMDUwL1NCX3J4VVpTaFVxYUthbXIubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwX1NCX3J4VVpTaFVxYUthbXJfMzA1MHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_SB_rxUZShUqaKamr_3050p.mp4",
+      "suggested_filename": "XDown.app_SB_rxUZShUqaKamr_3050p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 3050,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 0,
+      "role": "main"
+    },
+    {
+      "quality": 1080,
+      "quality_source": "derived-url",
+      "label": "Download MP4 (1524p)",
+      "labels": [
+        "Download MP4 (1524p)"
+      ],
+      "ext": "mp4",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMTA4MHgxNTI0LzZmYURwa3R3Qi16YzcxQlcubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwXzZmYURwa3R3Qi16YzcxQldfMTUyNHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://video.twimg.com/amplify_video/2128998860131299328/vid/avc1/1080x1524/6faDpktwB-zc71BW.mp4?tag=29",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3ZpZGVvLnR3aW1nLmNvbS9hbXBsaWZ5X3ZpZGVvLzIxMjg5OTg4NjAxMzEyOTkzMjgvdmlkL2F2YzEvMTA4MHgxNTI0LzZmYURwa3R3Qi16YzcxQlcubXA0P3RhZz0yOSIsImZpbGVuYW1lIjoiWERvd24uYXBwXzZmYURwa3R3Qi16YzcxQldfMTUyNHAubXA0IiwibmJmIjoxNzk2Nzg5MjA3LCJleHAiOjE3OTY3OTI4MDcsImlhdCI6MTc5Njc4OTIwN30.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_6faDpktwB-zc71BW_1524p.mp4",
+      "suggested_filename": "XDown.app_6faDpktwB-zc71BW_1524p.mp4",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": 1524,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 0,
+      "role": "main"
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "封面",
+      "labels": [
+        "封面"
+      ],
+      "ext": "webp",
+      "bytes": null,
+      "url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaEfXQ8Ggx1Ya0zAzLEQ17lNDeUWMJgIegnBL~tplv-dy-360p.webp",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-p-0015c000-ce/oMaEfXQ8Ggx1Ya0zAzLEQ17lNDeUWMJgIegnBL~tplv-dy-360p.webp",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_cover.webp",
+      "suggested_filename": "douyin_7716565742293000379_cover.webp",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 0,
+      "role": "cover"
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 1",
+      "labels": [
+        "图片 1"
+      ],
+      "ext": "webp",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/img0~tplv-dy-3600.webp",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_1.webp",
+      "suggested_filename": "douyin_7716565742293000379_1.webp",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 1,
+      "role": "main"
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 2",
+      "labels": [
+        "图片 2"
+      ],
+      "ext": "webp",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/img1~tplv-dy-3600.webp",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_2.webp",
+      "suggested_filename": "douyin_7716565742293000379_2.webp",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 2,
+      "role": "main"
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "label": "图片 3",
+      "labels": [
+        "图片 3"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-0813c001/img2~tplv-dy-3600.jpeg",
+      "gateway_url": null,
+      "via": "direct",
+      "filename": "TikVideo.App_7716565742293000379_3.jpeg",
+      "suggested_filename": "douyin_7716565742293000379_3.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-09T05:06:47Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null,
+      "group": 3,
+      "role": "main"
+    }
+  ],
+  "provider": "xdown.api/ajaxSearch",
+  "provider_chain": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "ok",
+      "elapsed_ms": null,
+      "snapshot_ref": null,
+      "note": "assets=6 distinct, deduped=0"
+    }
+  ],
+  "resolved_at": "2026-12-09T04:06:27.531Z",
+  "expires_at": "2026-12-09T05:06:47Z",
+  "ttl_s": 3600,
+  "assets_stats": {
+    "renditions": 2,
+    "anchors_total": 6,
+    "anchors_media": 6,
+    "assets_distinct": 6,
+    "deduped": 0,
+    "entity_decoded_hrefs": 0
+  },
+  "warnings": [],
+  "synthetic": true,
+  "provenance": {
+    "why": "覆盖 §5.4 的混合场景：一个视频的多个档位同 group，另一个独立视频另一 group，图集图各自 group，封面 role=cover。",
+    "not_real": "视频档位取自 fixtures/positive/a_x.json 的**真实抓取值**（真 URL、真字节数）；新增的第二个视频与三张图是手写的，形状仿抖音 CDN。合成部分没有任何字节被下载或校验。",
+    "shape_from": "视频部分 = a_x.json 真实数据；图片与第二视频的 host/路径形状取自 fixtures/raw/b_douyin_tikvideo.json 中真实出现的 douyinpic.com / zjcdn.com 路径。",
+    "enforces": "§5.4：同 group 只放可互替的档位；不同资源各自一组；封面跟随所属 group 且 role=cover、不得与下载档位重复。",
+    "if_this_ever_becomes_real": "删掉本文件，抓真实混合帖。",
+    "gate_note": "validate.mjs 对 synthetic 跳过 parity，强制 asset-grouping 与 cover-dedup 检查。"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_invalid_xdown",
+  "case_kind": "negative",
+  "reachability": "replay-only",
+  "reachability_why": "live 里到不了这一层：extractFirstUrl() 对无 host 的输入返回 null（\"the scheme is not followed by a host\"），preflight 会以 INVALID_URL 拦下且 0 请求。本条记录的是「上游对垃圾输入的真实回答」，**不是用户路径的预期结果**。用户粘贴垃圾文本得到的是 preflight 的 INVALID_URL。",
+  "platform": null,
+  "expect_error": null,
+  "request": {
+    "url": "this is not a url",
+    "transport": "POST https://xdown.app/api/ajaxSearch",
+    "headers_required": [
+      "User-Agent",
+      "X-Requested-With: XMLHttpRequest",
+      "Referer",
+      "Origin",
+      "Content-Type"
+    ]
+  },
+  "captured_at": "2026-12-09T04:07:48.294Z",
+  "rate_limit_ms": 1100,
+  "note": "非 URL 文本 → 上游 statusCode 326 → 输入无 host，无覆盖证据 → skipped（不是 INVALID_URL；后者由 preflight 负责）。",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "latency_ms": 945,
+  "upstream_json": {
+    "status": "ok",
+    "statusCode": 326,
+    "msg": "Invalid link. Enter the Twitter url and try again!"
+  },
+  "expected_by_contract": {
+    "rule": "CONTRACT.md §3.4.1.1 — 无 host 的 326 判 skipped（覆盖表判定需要 host 作证据）",
+    "why_skipped": "request.url 解析不出 host ⇒ 没有证据说「你走错站了」，也就没有证据说「这是我的站但畸形」⇒ 证据不足时不伪造终止性错误。",
+    "why_not_invalid_url": "「这不是链接」是 preflight 的判断（判据：能否提取出 http(s) URL）。P1 的 326 说「provider 处理不了」。两者码相同但证据来源不同，在 P1 层颁 preflight 的结论是越界。",
+    "unreachable_in_live": "实测 resolve() 对同一输入返回 INVALID_URL + hint=preflight + 0 请求；且 extractFirstUrl(\"https://\") 返回 null（the scheme is not followed by a host）⇒ 凡过 preflight 的 URL 必有 host。故本分支只在 replay 可达。"
+  },
+  "expect_outcome": "skipped"
+}

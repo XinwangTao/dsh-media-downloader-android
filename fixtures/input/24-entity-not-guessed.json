@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "24-entity-not-guessed",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 里出现 `&copy;` 与 `&lt;` —— 用户想表达的就是这些字面量，不是 © 和 <。",
+  "input": "https://x.com/a?t=&copy;x&amp;u=&lt;y 尾巴",
+  "expected_extracted_url": "https://x.com/a?t=&copy;x&u=&lt;y",
+  "expected_platform": "x",
+  "must_cover": "**不猜命名实体**：白名单只有 amp/nbsp + 数字 38/160；`&copy;` `&lt;` 原样保留。猜实体等于替用户改写链接（`&copy;`→© 会让提取提前截断成 `?t=`，指向另一个资源）。"
+}

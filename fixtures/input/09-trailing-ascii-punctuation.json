@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "09-trailing-ascii-punctuation",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 以 ASCII 逗号结尾（无空格）。",
+  "input": "https://v.douyin.com/xxx/, 后面还有话",
+  "expected_extracted_url": "https://v.douyin.com/xxx/",
+  "expected_platform": "douyin",
+  "must_cover": "ASCII 句末标点同样要剥离；但成对的右括号不能剥（见 12）。"
+}

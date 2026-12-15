@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "22-entity-double-escaped",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：用户文本里字面存在 `&amp;`，被上游又转义了一层成 `&amp;amp;`。",
+  "input": "https://x.com/a?b=1&amp;amp;c=2 看看",
+  "expected_extracted_url": "https://x.com/a?b=1&amp;c=2",
+  "expected_platform": "x",
+  "must_cover": "**只解一层**：`&amp;amp;` 必须得到 `&amp;` 而不是 `&`。递归解码会把用户字面写的 `&amp;` 改写成 `&`，改变 URL 语义并制造新的等价类问题。"
+}

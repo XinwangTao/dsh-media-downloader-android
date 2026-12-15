@@ -1,0 +1,28 @@
+{
+  "schema_version": "resolve-error/v1",
+  "ok": false,
+  "source_url": "https://v.douyin.com/wbFtQ58c5NI/",
+  "failure_stage": "resolve",
+  "error": {
+    "code": "NETWORK_UNREACHABLE",
+    "message": "cannot reach v.douyin.com: The operation was aborted due to timeout",
+    "retryable": true,
+    "hint": null,
+    "details": {
+      "replay_of": "fixtures/raw/neg_unreachable_douyin_direct.json",
+      "elapsed_budget_ms": 8000
+    }
+  },
+  "attempts": [
+    {
+      "provider": "native.douyin",
+      "host": "v.douyin.com",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "unreachable",
+      "error_code": "NETWORK_UNREACHABLE",
+      "elapsed_ms": 8000,
+      "snapshot_ref": "fixtures/raw/neg_unreachable_douyin_direct.json"
+    }
+  ],
+  "failed_at": "2026-12-09T04:18:28.602Z"
+}

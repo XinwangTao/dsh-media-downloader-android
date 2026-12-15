@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "12-entity-ampersand",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：查询串里出现 HTML 转义的 `&amp;`。",
+  "input": "https://x.com/a?b=1&amp;c=2 看看",
+  "expected_extracted_url": "https://x.com/a?b=1&c=2",
+  "expected_platform": "x",
+  "must_cover": "`&amp;` 必须解码成 `&`，否则查询参数变成 `amp;c=2` —— 那是另一个资源。"
+}

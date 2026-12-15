@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "25-entity-hex-variants",
+  "category": "entity",
+  "provenance": "synthetic",
+  "provenance_note": "构造：十六进制字符引用的大小写四种写法 `&#x26;` `&#X26;` `&#xa0;` `&#XA0;`。",
+  "input": "https://x.com/a?b=1&#x26;c=2&#X26;d=3&#xa0;尾巴",
+  "expected_extracted_url": "https://x.com/a?b=1&c=2&d=3",
+  "expected_platform": "x",
+  "must_cover": "十六进制引用必须大小写通吃（`x` 与 `X` 两种前缀、`a0` 与 `A0` 两种尾数）。漏掉大写写法在真实转义文本里很常见。"
+}

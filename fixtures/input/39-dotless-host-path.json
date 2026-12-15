@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "39-dotless-host-path",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "构造：无点 host 且路径无扩展名（内网形态）。审查单 B2 的 https://intranet/api 原样。",
+  "input": "打开 https://intranet/api 看看",
+  "expected_extracted_url": "https://intranet/api",
+  "expected_platform": "unknown",
+  "must_cover": "第二个 dotless host 形状。与 35 一起证明「不得要求 host 含点」不是只对 localhost 成立。"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "resolve-error/v1",
+  "ok": false,
+  "source_url": "https://x.com/0xKapri/status/2128999229636891005",
+  "failure_stage": "resolve",
+  "error": {
+    "code": "NETWORK_UNREACHABLE",
+    "message": "cannot reach xdown.app.invalid: ENOTFOUND",
+    "retryable": true,
+    "hint": null,
+    "details": {
+      "replay_of": "fixtures/raw/neg_api_unreachable.json",
+      "elapsed_budget_ms": null
+    }
+  },
+  "attempts": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app.invalid",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "unreachable",
+      "error_code": "NETWORK_UNREACHABLE",
+      "elapsed_ms": null,
+      "snapshot_ref": "fixtures/raw/neg_api_unreachable.json"
+    }
+  ],
+  "failed_at": "2026-12-09T04:18:28.884Z"
+}

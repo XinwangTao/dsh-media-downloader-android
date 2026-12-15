@@ -1,0 +1,29 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_kind": "negative",
+  "rate_limit_ms": 1100,
+  "http_status": 200,
+  "captured_at": "2026-12-10T03:55:00Z",
+  "case_id": "neg_own_host_malformed_326",
+  "platform": "x",
+  "expect_error": "INVALID_URL",
+  "expect_outcome": "INVALID_URL",
+  "request": {
+    "url": "https://x.com/foo",
+    "transport": "POST https://xdown.app/api/ajaxSearch"
+  },
+  "synthetic": false,
+  "provenance": {
+    "why": "真实抓取（2026-12-10）。xdown **自己平台**的畸形链接。",
+    "captured": "https://x.com/foo → xdown.app 实抓，statusCode=326，无 p。",
+    "shows": "与 https://youtube.com/... @ xdown 的响应**逐字相同**（同 statusCode、同无 p、同 msg）。所以仅凭响应无法区分「走错站」与「本平台畸形」——必须看输入 host 是否在 provider 覆盖内。"
+  },
+  "note": "本平台 + 畸形 ⇒ INVALID_URL（终止性）。若误判成 skipped，会一路跳到 P2，用户从「链接不合法」变成「提取失败/可重试」。",
+  "upstream_json": {
+    "status": "ok",
+    "statusCode": 326,
+    "msg": "Invalid link. Enter the Twitter url and try again!"
+  },
+  "expect_outcome_note": "本平台 + 畸形 ⇒ 具体终态是 INVALID_URL（终止性），不是笼统的 \"error\"。声明得足够具体，回放才能逐字比对。"
+}

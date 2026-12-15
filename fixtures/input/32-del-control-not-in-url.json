@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "32-del-control-not-in-url",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "该字符既不在白名单（可打印 ASCII 去掉 \"'<>`\\\\）里，也不在实现惯用的黑名单（空白 + \"'<>）里 —— 这正是两套规则的分歧带。黑名单实现会把它吞进 URL 发给第三方。（DEL，控制符非空白）",
+  "input": "看这个https://v.douyin.com/abctail 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc",
+  "expected_platform": "douyin",
+  "must_cover": "DEL (U+007F) 必须终止 URL。它是控制符但**不是**空白，`\\s` 不匹配它。"
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_id": "neg_notfound_xdown",
+  "case_kind": "negative",
+  "platform": null,
+  "expect_error": "NOT_FOUND",
+  "request": {
+    "url": "https://x.com/0xKapri/status/1000000000000000000",
+    "transport": "POST https://xdown.app/api/ajaxSearch",
+    "headers_required": [
+      "User-Agent",
+      "X-Requested-With: XMLHttpRequest",
+      "Referer",
+      "Origin",
+      "Content-Type"
+    ]
+  },
+  "captured_at": "2026-12-09T04:07:51.079Z",
+  "rate_limit_ms": 1100,
+  "note": "well-formed but non-existent status id",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "latency_ms": 2632,
+  "upstream_json": {
+    "status": "ok",
+    "statusCode": 404,
+    "msg": "Video not found. Maybe the video is private or blocked."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "16-zero-width-space",
+  "category": "whitespace",
+  "provenance": "synthetic",
+  "provenance_note": "构造：U+200B 零宽空格夹在 URL 与散文之间（从网页复制时常见）。",
+  "input": "https://v.douyin.com/abc111/​后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc111/",
+  "expected_platform": "douyin",
+  "must_cover": "U+200B 是分隔符。JS 的 \\s 不匹配 U+200B，照抄「空白清单」仍会漏；ASCII 白名单规则天然覆盖。"
+}

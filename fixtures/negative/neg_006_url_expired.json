@@ -1,0 +1,30 @@
+{
+  "schema_version": "resolve-error/v1",
+  "ok": false,
+  "source_url": "https://x.com/0xKapri/status/2128999229636891005",
+  "failure_stage": "resolve",
+  "error": {
+    "code": "URL_EXPIRED",
+    "message": "result expired at 2026-12-09T05:06:47Z; re-resolve, do not retry the URLs",
+    "retryable": true,
+    "hint": "expired_token",
+    "details": {
+      "expires_at": "2026-12-09T05:06:47Z",
+      "resolved_at": "2026-12-09T04:06:27.531Z",
+      "ttl_s": 3600,
+      "detected_by": "assertFresh(pre-flight)"
+    }
+  },
+  "attempts": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "ok",
+      "elapsed_ms": null,
+      "snapshot_ref": "fixtures/raw/a_x_xdown.json",
+      "note": "resolution succeeded, but the signed URLs had already expired"
+    }
+  ],
+  "failed_at": "2026-12-09T07:00:00.000Z"
+}

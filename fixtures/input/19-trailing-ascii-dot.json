@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "19-trailing-ascii-dot",
+  "category": "trailing_punctuation",
+  "provenance": "synthetic",
+  "provenance_note": "构造：URL 以 ASCII 句点收尾（英文文案常见）。",
+  "input": "See https://example.com/file.mp4.",
+  "expected_extracted_url": "https://example.com/file.mp4",
+  "expected_platform": "unknown",
+  "must_cover": "尾部句点必须剥离；否则按 file.mp4. 去取会 404。"
+}

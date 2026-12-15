@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "04-bare-url",
+  "category": "bare_url",
+  "provenance": "captured",
+  "provenance_note": "与 fixtures/raw/b_douyin_tikvideo.json 的 request.url 完全一致。",
+  "input": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_extracted_url": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_platform": "douyin",
+  "must_cover": "已有路径不得回归：裸链接必须原样返回（identity，不做任何\"规范化\"）。"
+}

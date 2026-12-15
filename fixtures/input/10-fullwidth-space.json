@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "10-fullwidth-space",
+  "category": "whitespace",
+  "provenance": "synthetic",
+  "provenance_note": "构造：全角空格 U+3000 夹在 URL 与后续链接之间。",
+  "input": "https://v.douyin.com/aaa111/　https://x.com/0xKapri/status/2128999229636891005",
+  "expected_extracted_url": "https://v.douyin.com/aaa111/",
+  "expected_platform": "douyin",
+  "must_cover": "U+3000 是分隔符。只把 ASCII 空白当分隔符的实现会让两条 URL 粘连。"
+}

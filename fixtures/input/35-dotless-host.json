@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "35-dotless-host",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "构造：host 无点（localhost）。契约 §11.2 第5步明确\"故意不要求 host 含 .\"。",
+  "input": "看这个 https://localhost:8080/x 后面的话",
+  "expected_extracted_url": "https://localhost:8080/x",
+  "expected_platform": "unknown",
+  "must_cover": "**§11.2 第5步：不得要求 host 含点**。安卓侧曾写成 host.contains(\".\") 违约（审查单 B2）。dotless host 必须被提取，platform=unknown，由下游 provider 以 326 拒绝——这是设计。"
+}

@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "05-padded-url",
+  "category": "whitespace",
+  "provenance": "captured",
+  "provenance_note": "对应 baseline 用例 C（前后空格实测 ok:true）。换行/制表符为同族补强。",
+  "input": "  \n\thttps://v.douyin.com/wbFtQ58c5NI/  \r\n ",
+  "expected_extracted_url": "https://v.douyin.com/wbFtQ58c5NI/",
+  "expected_platform": "douyin",
+  "must_cover": "空格 / 制表符 / 换行 / 回车都是分隔符，首尾一律剥离。"
+}

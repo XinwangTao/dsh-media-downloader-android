@@ -1,0 +1,11 @@
+{
+  "input_case_version": "input-case/v1",
+  "id": "34-pipe-preserved",
+  "category": "charset",
+  "provenance": "synthetic",
+  "provenance_note": "白名单内但常被误判为非法字符，必须保留。",
+  "input": "看这个https://v.douyin.com/abc|tail 后面的话",
+  "expected_extracted_url": "https://v.douyin.com/abc|tail",
+  "expected_platform": "douyin",
+  "must_cover": "`|` (U+007C) 必须**保留**：它在白名单内，黑名单实现也保留，两边一致。"
+}

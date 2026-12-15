@@ -1,0 +1,95 @@
+{
+  "schema_version": "resolve-result/v1",
+  "ok": true,
+  "source_url": "https://x.com/Jinsheng_0_0/status/2115629625523236971/photo/2?s=19",
+  "platform": "x",
+  "id": "2115629625523236971",
+  "title": null,
+  "author": null,
+  "duration_s": null,
+  "cover": "https://pbs.twimg.com/media/HVw57RTboAAu1Iy.jpg",
+  "assets": [
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "group": 0,
+      "label": "Download Photo",
+      "labels": [
+        "Download Photo"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSVGJvQUF1MUl5LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UlRib0FBdTFJeS5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://pbs.twimg.com/media/HVw57RTboAAu1Iy.jpg",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSVGJvQUF1MUl5LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UlRib0FBdTFJeS5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_HVw57RTboAAu1Iy.jpg",
+      "suggested_filename": "XDown.app_HVw57RTboAAu1Iy.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-10T06:22:36Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    },
+    {
+      "quality": null,
+      "quality_source": "not_applicable",
+      "group": 1,
+      "label": "Download Photo",
+      "labels": [
+        "Download Photo"
+      ],
+      "ext": "jpg",
+      "bytes": null,
+      "url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSRGFjQUFvOV84LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UkRhY0FBbzlfOC5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "source_url": "https://pbs.twimg.com/media/HVw57RDacAAo9_8.jpg",
+      "gateway_url": "https://dl.snapcdn.app/get?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmwiOiJodHRwczovL3Bicy50d2ltZy5jb20vbWVkaWEvSFZ3NTdSRGFjQUFvOV84LmpwZyIsImZpbGVuYW1lIjoiWERvd24uYXBwX0hWdzU3UkRhY0FBbzlfOC5qcGciLCJuYmYiOjE3OTY4ODAxNTYsImV4cCI6MTc5Njg4Mzc1NiwiaWF0IjoxNzk2ODgwMTU2fQ.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "via": "gateway",
+      "filename": "XDown.app_HVw57RDacAAo9_8.jpg",
+      "suggested_filename": "XDown.app_HVw57RDacAAo9_8.jpg",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      },
+      "is_hd_hint": false,
+      "label_quality_hint": null,
+      "expires_at": "2026-12-10T06:22:36Z",
+      "ttl_s": 3600,
+      "measures": null,
+      "verified": null
+    }
+  ],
+  "provider": "xdown.api/ajaxSearch",
+  "provider_chain": [
+    {
+      "provider": "xdown.api/ajaxSearch",
+      "host": "xdown.app",
+      "endpoint": "/api/ajaxSearch",
+      "outcome": "ok",
+      "elapsed_ms": null,
+      "snapshot_ref": "fixtures/raw/f_xgallery_real_xdown.json",
+      "note": "assets=2 distinct, deduped=0"
+    }
+  ],
+  "resolved_at": "2026-12-10T05:21:00Z",
+  "expires_at": "2026-12-10T06:22:36Z",
+  "ttl_s": 3600,
+  "assets_stats": {
+    "anchors_total": 3,
+    "anchors_media": 2,
+    "assets_distinct": 2,
+    "deduped": 0,
+    "entity_decoded_hrefs": 0,
+    "gateway_assets": 2,
+    "direct_assets": 0
+  },
+  "warnings": [
+    {
+      "code": "TITLE_MISSING",
+      "message": "no <h3> title found"
+    }
+  ]
+}

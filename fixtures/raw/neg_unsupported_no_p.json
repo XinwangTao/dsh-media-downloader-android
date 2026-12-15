@@ -1,0 +1,28 @@
+{
+  "kind": "raw_snapshot",
+  "snapshot_version": "raw-snapshot/v1",
+  "case_kind": "negative",
+  "rate_limit_ms": 1100,
+  "http_status": 200,
+  "captured_at": "2026-12-10T03:55:00Z",
+  "case_id": "neg_unsupported_no_p",
+  "platform": "unknown",
+  "expect_error": null,
+  "expect_outcome": "skipped",
+  "request": {
+    "url": "https://youtube.com/shorts/dsRdmVeRXiw?si=E8UNyW5SyWtRasCv",
+    "transport": "POST https://xdown.app/api/ajaxSearch"
+  },
+  "synthetic": false,
+  "provenance": {
+    "why": "真实抓取（2026-12-10）。用户给的真实 YouTube Shorts 链接，xdown 无法处理。",
+    "captured": "https://youtube.com/shorts/dsRdmVeRXiw?si=E8UNyW5SyWtRasCv → xdown.app 实抓，statusCode=326，**无 p 字段**。",
+    "shows": "旧判据（326 且 p 非空）在此失效 → 误判 INVALID_URL（终止性）→ 断掉 P2 路径。新判据（host 不在 xdown 覆盖内）⇒ skipped。"
+  },
+  "note": "p 缺失时仍必须判 skipped —— 这是本用例的全部意义。",
+  "upstream_json": {
+    "status": "ok",
+    "statusCode": 326,
+    "msg": "Invalid link. Enter the Twitter url and try again!"
+  }
+}
