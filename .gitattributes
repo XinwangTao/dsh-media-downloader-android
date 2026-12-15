@@ -6,6 +6,12 @@ gradlew text eol=lf
 *.sh text eol=lf
 *.bat text eol=crlf
 
+# Prose and legal text are LF everywhere. `text=auto` would have rewritten
+# LICENSE to CRLF on a Windows checkout, which makes it differ byte-for-byte from
+# the same LICENSE in the plugin repository — the two are meant to be identical.
+LICENSE text eol=lf
+*.md text eol=lf
+
 # Byte-exact artefacts: signing material and packaged binaries must never be
 # normalised (a rewritten .jks is a corrupt .jks).
 *.jks binary
