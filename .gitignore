@@ -1,0 +1,41 @@
+# ---- build output ----
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# ---- machine-specific ----
+# Written by tools/android/env.ps1; contains an absolute SDK path.
+local.properties
+
+# ---- signing material: the whole directory, not a file list ----
+# A file-by-file list is one new filename away from leaking a private key. This
+# directory holds release.jks, keystore.properties and .password — the last one
+# was missed by the earlier pattern list even though it is 24 characters of
+# plaintext signing password.
+keystore/
+*.keystore
+*.jks
+keystore.properties
+
+# ---- IDE ----
+.idea/
+*.iml
+
+# ---- third-party binaries distributed as release assets ----
+# 103 MB of AARs made a clone take long enough to fail outright ("early EOF" on
+# a 106 MB fetch). They are build inputs, not source, so they ship as release
+# assets and the README says where to put them.
+app/libs/*.aar
+
+# ---- captured evidence ----
+# The run scripts and notes are worth keeping: they document how the app was
+# verified on a real device. The captures themselves are not — `douyin_720p.mp4`
+# is a downloaded video from a third-party post, and redistributing it in a public
+# repository is not ours to do. Kept out; the scripts that produced them stay.
+app/evidence/*
+!app/evidence/e2e.ps1
+!app/evidence/README.md

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">短视频下载器</string>
+    <string name="app_subtitle">粘贴链接 → 解析 → 选档 → 下载</string>
+
+    <!-- 输入 -->
+    <string name="input_hint">粘贴抖音 / TikTok / X 的链接</string>
+    <string name="input_content_desc">链接输入框</string>
+    <string name="action_resolve">解析</string>
+    <string name="action_resolve_desc">解析输入的链接</string>
+    <string name="action_clear">清空</string>
+    <string name="action_clear_desc">清空输入框</string>
+    <string name="action_paste">粘贴</string>
+    <string name="action_paste_desc">从剪贴板粘贴链接</string>
+    <string name="clipboard_found">检测到剪贴板里的链接，点按填入</string>
+
+    <!-- 结果 -->
+    <string name="state_empty_title">还没有解析结果</string>
+    <string name="state_empty_body">在上方输入链接并点「解析」。只支持公开内容，不登录、不绕 DRM。</string>
+    <string name="state_loading">正在解析…</string>
+    <string name="assets_header">可选档位（按实测画质降序）</string>
+    <string name="action_download">下载选中档位</string>
+    <string name="action_download_desc">下载当前选中的档位</string>
+    <string name="meta_authorless">作者信息未提供</string>
+
+    <!-- 档位行 -->
+    <string name="quality_measured">已实测 %1$dx%2$d</string>
+    <string name="quality_derived">由 URL 推导 %1$dp</string>
+    <string name="quality_unknown">画质未知（不猜测）</string>
+    <string name="quality_audio">纯音频</string>
+    <string name="quality_image">图片</string>
+    <string name="asset_size_unknown">大小未知（未下载）</string>
+    <string name="asset_selected">已选中</string>
+
+    <!-- 进度 / 任务 -->
+    <string name="task_header">下载记录</string>
+    <string name="action_clear_finished">清空已结束</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_cancel_desc">取消这个下载任务</string>
+    <string name="action_retry">重试</string>
+    <string name="action_retry_desc">重新解析并重试这个下载</string>
+    <string name="action_remove">删除记录</string>
+    <string name="action_remove_desc">删除这条下载记录</string>
+    <string name="status_queued">排队中</string>
+    <string name="status_running">下载中</string>
+    <string name="status_completed">已完成</string>
+    <string name="status_failed">失败</string>
+    <string name="status_canceled">已取消</string>
+    <string name="phase_verify">校验中</string>
+    <string name="phase_land">写入下载目录</string>
+    <string name="task_landing">已保存到 %1$s</string>
+    <string name="task_sha">sha256 %1$s…</string>
+    <string name="task_measured">实测 %1$dx%2$d · %3$s</string>
+
+    <!-- 通知 -->
+    <string name="channel_downloads">下载进度</string>
+    <string name="channel_downloads_desc">前台下载任务的进度通知</string>
+    <string name="channel_events">下载结果</string>
+    <string name="notif_preparing">准备下载</string>
+    <string name="notif_waiting">等待下一个任务</string>
+    <string name="notif_done_title">下载完成</string>
+    <string name="notif_done_text">%1$s（%2$s）已写入 Download 目录</string>
+    <string name="notif_failed_title">下载失败</string>
+    <string name="notif_failed_text">打开应用查看原因并重试</string>
+
+    <!-- 错误码（中文翻译，见 ErrorText.kt） -->
+    <string name="err_INVALID_URL">链接不合法或不受支持</string>
+    <string name="err_NOT_FOUND">内容不存在，或已删除 / 私密</string>
+    <string name="err_PRIVATE">内容受保护，无法访问</string>
+    <string name="err_NETWORK_UNREACHABLE">网络不可达，请检查手机网络后重试</string>
+    <string name="err_RATE_LIMITED">请求过于频繁，请稍后重试</string>
+    <string name="err_EXTRACTION_FAILED">站点页面结构变化，解析失败</string>
+    <string name="err_VERIFY_FAILED">下载产物校验未通过</string>
+    <string name="err_URL_EXPIRED">签名链接已过期，需要重新解析</string>
+    <string name="err_UNKNOWN">未知错误</string>
+
+    <!-- 自检 -->
+    <string name="action_selftest">网络自检</string>
+    <string name="action_selftest_desc">检查手机到解析服务的连通性</string>
+    <string name="selftest_title">网络自检</string>
+    <string name="selftest_close">关闭</string>
+
+    <!-- 权限 -->
+    <string name="notif_permission_denied">已关闭通知权限：进度仍会显示在应用内</string>
+    <string name="storage_permission_needed">需要存储权限才能写入 Download 目录</string>
+
+    <!-- 封面预览 -->
+    <string name="cover_description">封面预览</string>
+</resources>

@@ -1,0 +1,240 @@
+{
+  "measurement_version": "measurements/v1",
+  "generated_at": "2026-12-09T04:18:17.380Z",
+  "generated_by": "node tools/probe/measure-fixtures.mjs",
+  "note": "ffprobe evidence for renditions that were actually downloaded. resolve.mjs matches entries by filename first, then source_url, and promotes quality -> measured only on a match.",
+  "match_order": [
+    "filename",
+    "source_url"
+  ],
+  "entries": [
+    {
+      "filename": "XDown.app_kY3Zzvhg3huy9D-y_676p.mp4",
+      "label": "Download MP4 (676p)",
+      "note": "sample A, retrieved through dl.snapcdn.app; label says 676p, frame is 480x676",
+      "local_file": "tools/probe/artifacts/media/x_676p_gateway.mp4",
+      "verified": {
+        "at": "2026-12-09T04:08:49Z",
+        "http_status": 200,
+        "bytes": 1638847,
+        "sha256": "aa8641750514109dd5eb783d28ae780c450c7b02d9d6ea3700703b0b3156c91a",
+        "magic": [
+          {
+            "ext": "mp4",
+            "name": "ftyp",
+            "at": 4
+          }
+        ],
+        "measures": {
+          "width": 480,
+          "height": 676,
+          "quality": 480,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration_s": 25,
+          "bit_rate": 524431,
+          "has_audio": true
+        },
+        "playable": true,
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 480,
+              "height": 676,
+              "duration": "25.000000"
+            },
+            {
+              "index": 1,
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "48000",
+              "channels": 2,
+              "duration": "25.000000"
+            }
+          ],
+          "format": {
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "duration": "25.000000",
+            "size": "1638847",
+            "bit_rate": "524431"
+          }
+        }
+      }
+    },
+    {
+      "filename": "TikVideo.App_7716565742293000379.mp4",
+      "label": "Download MP4 [1]",
+      "note": "sample B; the non-HD label is the larger frame (720x1280)",
+      "local_file": "_probe_dl/Download_MP4_[1].mp4",
+      "verified": {
+        "at": "2026-12-09T04:03:10Z",
+        "http_status": 200,
+        "bytes": 2532434,
+        "sha256": "ea1dff29e848dd2ab60aa5a3e5fe5c00670e12be88eb59c60975ef084659118b",
+        "magic": [
+          {
+            "ext": "mp4",
+            "name": "ftyp",
+            "at": 4
+          }
+        ],
+        "measures": {
+          "width": 720,
+          "height": 1280,
+          "quality": 720,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration_s": 30,
+          "bit_rate": 675315,
+          "has_audio": true
+        },
+        "playable": true,
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "44100",
+              "channels": 2,
+              "duration": "30.000000"
+            },
+            {
+              "index": 1,
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 720,
+              "height": 1280,
+              "duration": "30.000000"
+            }
+          ],
+          "format": {
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "duration": "30.000000",
+            "size": "2532434",
+            "bit_rate": "675315"
+          }
+        }
+      }
+    },
+    {
+      "filename": "TikVideo.App_7716565742293000379-hd.mp4",
+      "label": "Download MP4 HD",
+      "note": "sample B; \"HD\" label measures SMALLER than MP4 [1] at 576x1024",
+      "local_file": "_probe_dl/Download_MP4_HD.mp4",
+      "verified": {
+        "at": "2026-12-09T04:03:20Z",
+        "http_status": 200,
+        "bytes": 2123729,
+        "sha256": "43cbae6b1b6a00de8299da9314e3270a8f06d2de65c72748775dcc6fa6101d99",
+        "magic": [
+          {
+            "ext": "mp4",
+            "name": "ftyp",
+            "at": 4
+          }
+        ],
+        "measures": {
+          "width": 576,
+          "height": 1024,
+          "quality": 576,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "duration_s": 30,
+          "bit_rate": 566327,
+          "has_audio": true
+        },
+        "playable": true,
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "aac",
+              "codec_type": "audio",
+              "sample_rate": "44100",
+              "channels": 2,
+              "duration": "30.000000"
+            },
+            {
+              "index": 1,
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 576,
+              "height": 1024,
+              "duration": "30.000000"
+            }
+          ],
+          "format": {
+            "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+            "duration": "30.000000",
+            "size": "2123729",
+            "bit_rate": "566327"
+          }
+        }
+      }
+    },
+    {
+      "filename": "TikVideo.App_7716565742293000379.mp3",
+      "label": "Download MP3",
+      "note": "sample B audio-only rendition; no video stream, quality not applicable",
+      "local_file": "_probe_dl/Download_MP3_andnbsp;_andnbsp;_andnbsp;_andnbsp;_andnbsp;.mp3",
+      "verified": {
+        "at": "2026-12-09T04:03:27Z",
+        "http_status": 200,
+        "bytes": 481892,
+        "sha256": "0842abb53370df6af99a5938bc721b490706f91be1d7934d12f282b80c809a28",
+        "magic": [
+          {
+            "ext": "mp3",
+            "name": "ID3",
+            "at": 0
+          }
+        ],
+        "measures": {
+          "width": null,
+          "height": null,
+          "quality": null,
+          "video_codec": null,
+          "audio_codec": "mp3",
+          "container": "mp3",
+          "duration_s": 30.041,
+          "bit_rate": 128329,
+          "has_audio": true
+        },
+        "playable": true,
+        "ffprobe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "mp3",
+              "codec_type": "audio",
+              "sample_rate": "44100",
+              "channels": 2,
+              "duration": "30.040813"
+            }
+          ],
+          "format": {
+            "format_name": "mp3",
+            "duration": "30.040813",
+            "size": "481892",
+            "bit_rate": "128329"
+          }
+        }
+      }
+    }
+  ]
+}

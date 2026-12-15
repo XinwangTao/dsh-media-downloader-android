@@ -1,0 +1,17 @@
+* text=auto
+
+# Keep the Gradle wrapper and shell scripts LF: a CRLF `gradlew` fails to run in
+# a Unix container, and CI clones on a Linux runner.
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Byte-exact artefacts: signing material and packaged binaries must never be
+# normalised (a rewritten .jks is a corrupt .jks).
+*.jks binary
+*.keystore binary
+*.apk binary
+*.aab binary
+*.jar binary
+*.png binary
+*.webp binary
